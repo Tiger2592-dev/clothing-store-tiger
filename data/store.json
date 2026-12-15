@@ -1,0 +1,165 @@
+{
+  "brand": {
+    "name": "NOVA SUPPLY",
+    "shortName": "NOVA",
+    "logo": "/logo.svg",
+    "tagline": "Streetwear made to be tried on.",
+    "currency": { "code": "USD", "locale": "en-US" },
+    "colors": {
+      "background": "#09090b",
+      "surface": "#141418",
+      "surfaceRaised": "#1c1c22",
+      "border": "#27272f",
+      "text": "#fafafa",
+      "muted": "#a1a1aa",
+      "accent": "#8b5cf6",
+      "accentText": "#ffffff"
+    },
+    "hero": {
+      "headline": "Wear what you discover",
+      "subtext": "Dress the mannequin with any piece before you buy. No guessing, just your look.",
+      "cta": "Shop the merch",
+      "ctaHref": "/shop",
+      "images": ["/products/varsity-jacket.jpg", "/products/hoodie.jpg", "/products/white-sneakers.jpg"]
+    },
+    "announcement": "Free shipping on orders over $100 · Try anything on in the fitting room",
+    "shipping": { "freeOver": 100, "flatRate": 8 },
+    "footer": "© NOVA SUPPLY. Sample store built for demo purposes."
+  },
+
+  "categories": [
+    { "id": "tees", "name": "Tees" },
+    { "id": "hoodies-sweats", "name": "Hoodies & Sweats" },
+    { "id": "jackets", "name": "Jackets" },
+    { "id": "trousers", "name": "Trousers" },
+    { "id": "shoes", "name": "Shoes" },
+    { "id": "hats", "name": "Hats" }
+  ],
+
+  "fittingRoom": {
+    "mannequin": "/mannequin/mannequin.png",
+    "mannequinCutout": "/mannequin/mannequin-cutout.png",
+    "hint": "Add another piece and it goes on top."
+  },
+
+  "products": [
+    {
+      "id": "logo-tee",
+      "name": "Logo Tee",
+      "price": 35,
+      "category": "tees",
+      "layer": "top",
+      "rating": 4.8,
+      "reviews": 214,
+      "image": "/products/logo-tee.jpg",
+      "cutout": "/cutouts/logo-tee.png",
+      "description": "Heavyweight black cotton tee with a small embroidered logo on the chest.",
+      "addedAt": "2026-12-10"
+    },
+    {
+      "id": "graphic-tee",
+      "name": "Graphic Tee",
+      "price": 35,
+      "compareAtPrice": 42,
+      "category": "tees",
+      "layer": "top",
+      "rating": 4.6,
+      "reviews": 128,
+      "image": "/products/graphic-tee.jpg",
+      "cutout": "/cutouts/graphic-tee.png",
+      "description": "Off-white boxy tee with a bold front print.",
+      "addedAt": "2026-12-08"
+    },
+    {
+      "id": "hoodie",
+      "name": "Hoodie",
+      "price": 79,
+      "category": "hoodies-sweats",
+      "layer": "top",
+      "rating": 4.9,
+      "reviews": 342,
+      "image": "/products/hoodie.jpg",
+      "cutout": "/cutouts/hoodie.png",
+      "description": "Brushed fleece pullover hoodie with a kangaroo pocket.",
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "crewneck",
+      "name": "Crewneck",
+      "price": 69,
+      "category": "hoodies-sweats",
+      "layer": "top",
+      "rating": 4.7,
+      "reviews": 96,
+      "image": "/products/crewneck.jpg",
+      "cutout": "/cutouts/crewneck.png",
+      "description": "Deep purple crewneck sweatshirt with ribbed cuffs and hem.",
+      "addedAt": "2026-12-05"
+    },
+    {
+      "id": "varsity-jacket",
+      "name": "Varsity Jacket",
+      "price": 189,
+      "category": "jackets",
+      "layer": "outer",
+      "rating": 4.9,
+      "reviews": 77,
+      "image": "/products/varsity-jacket.jpg",
+      "cutout": "/cutouts/varsity-jacket.png",
+      "description": "Wool body, faux-leather sleeves and striped rib trims.",
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "joggers",
+      "name": "Joggers",
+      "price": 69,
+      "category": "trousers",
+      "layer": "bottom",
+      "rating": 4.5,
+      "reviews": 158,
+      "image": "/products/joggers.jpg",
+      "cutout": "/cutouts/joggers.png",
+      "description": "Tapered fleece joggers with a drawstring waist.",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "white-sneakers",
+      "name": "White Sneakers",
+      "price": 109,
+      "category": "shoes",
+      "layer": "shoes",
+      "rating": 4.8,
+      "reviews": 263,
+      "image": "/products/white-sneakers.jpg",
+      "cutout": "/cutouts/white-sneakers.png",
+      "description": "Clean white leather low-tops that go with everything.",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "dad-cap",
+      "name": "Dad Cap",
+      "price": 29,
+      "category": "hats",
+      "layer": "hat",
+      "rating": 4.4,
+      "reviews": 61,
+      "image": "/products/dad-cap.jpg",
+      "cutout": "/cutouts/dad-cap.png",
+      "description": "Washed cotton cap with a curved brim and embroidered logo.",
+      "addedAt": "2026-12-01"
+    },
+    {
+      "id": "beanie",
+      "name": "Beanie",
+      "price": 25,
+      "category": "hats",
+      "layer": "hat",
+      "rating": 4.6,
+      "reviews": 84,
+      "image": "/products/beanie.jpg",
+      "cutout": "/cutouts/beanie.png",
+      "description": "Chunky rib-knit beanie with a folded cuff.",
+      "addedAt": "2026-12-09"
+    }
+  ]
+}
